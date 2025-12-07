@@ -1,0 +1,11 @@
+# Dependency folder
+node_modules/
+
+# Environment variables - CRITICAL for security
+.env
+.env.local
+
+# Other ignored files
+/dist
+/build
+npm-debug.log*
