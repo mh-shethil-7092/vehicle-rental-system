@@ -22,3 +22,4 @@ router.put("/:bookingId/cancel", authenticateToken, cancelUserBooking);
 router.put("/:bookingId/return", authenticateToken, isAdmin, returnBooking);
 
 export default router;
+// bookings.routes.ts

@@ -7,3 +7,5 @@ router.post("/signup", signup);
 router.post("/signin", signin);
 
 export default router;
+
+// auth.routes.ts

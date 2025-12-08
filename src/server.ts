@@ -2,11 +2,10 @@ import dotenv from "dotenv";
 dotenv.config();
 
 import app from "./app";
-import { pool } from "./config/db";  // import pool correctly
+import { pool } from "./config/db";
 
 const PORT = process.env.PORT || 5000;
 
-// 🔥 Test DB when server starts
 async function startServer() {
   try {
     const result = await pool.query("SELECT NOW()");
